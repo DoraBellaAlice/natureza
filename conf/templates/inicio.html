@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natureza</title>
+    {% load static %} <link rel= "stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    
+    <div class="faixa-movimento">
+    <h1>Bem Vindo ao Mundo da Natureza!</h1>
+    </div>
+
+    <img src="{% static 'imagens/arvore.jpg' %}" alt= "arvore da natureza">
+   
+    <p><h2>Conheça a beleza da Natureza.</h2></p>
+
+    <p>
+        A natureza é essencial para a vida.
+        Vamos aprender a preservá-lá!
+    </p>
+
+    <a href= "{% url 'projetos' %}">Conheça nossos projetos</a>
+
+    <script src="{% static 'js/script.js' %}" defer</script>
+</body>
+</html>

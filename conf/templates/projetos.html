@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos da Natureza!</title>
+
+    {% load static %} 
+    <link rel= "stylesheet" href= "{% static 'css/style.css' %}">
+</head>
+<body>
+    <nav>
+        <a href="{% url 'inicio' %}"> Início</a>
+
+        <a href="{% url 'projetos' %}">Projetos</a> </nav>
+
+        <div class="faixa-movimento">
+
+        <h1> Preservar a natureza é cuidar de nosso futuro!</h1>
+        </div>
+    
+</body>
+</html>
